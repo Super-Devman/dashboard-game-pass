@@ -4,9 +4,8 @@
 
 ---
 
-## 🧩 Entendendo o Desafio  
-O objetivo deste projeto foi **criar um dashboard de vendas no Excel** focado na **organização e visualização de dados**, transformando informações brutas em **insights claros e acionáveis**.  
-A proposta faz parte de um desafio prático do **Bootcamp Klabin – Excel e Power BI Dashboards**, com ênfase na etapa de **análise e apresentação visual** dos dados.  
+## 🧩 Projeto
+Este projeto é **um dashboard de vendas no Excel** focado na **organização e visualização de dados**, transformando informações brutas em **insights claros e acionáveis**.  
 
 ---
 
